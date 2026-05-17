@@ -1,0 +1,2 @@
+<START:person> John <END> lives in London
+<START:person> Mary <END> works at Google
