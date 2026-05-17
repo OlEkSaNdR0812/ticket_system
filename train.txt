@@ -1,2 +1,14 @@
-<START:person> John <END> lives in London
-<START:person> Mary <END> works at Google
+sports Football match was exciting
+sports Team scored a goal
+sports Player kicked the ball
+sports Basketball game was intense
+sports Coach trained the team
+tech Java is a programming language
+tech New iPhone released
+tech Software development is growing
+tech AI is transforming technology
+tech Spring Boot is popular
+business Company profit increased
+business Stock market is rising
+business CEO announced new plan
+business Investment brings returns
