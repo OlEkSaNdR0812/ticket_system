@@ -1,0 +1,20 @@
+positive I love this product
+positive This is amazing
+positive Very good service
+positive Excellent quality
+positive I am happy with this
+positive This product is fantastic
+positive I really like it
+positive супер якість
+positive дуже добре працює
+positive мені подобається
+negative I hate this product
+negative This is terrible
+negative Very bad experience
+negative Poor quality
+negative I am disappointed
+negative This is awful
+negative I don't like it
+negative дуже погано
+negative жахлива якість
+negative не рекомендую
