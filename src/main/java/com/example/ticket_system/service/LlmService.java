@@ -15,9 +15,7 @@ public class LlmService {
 
     private final RestTemplate restTemplate = new RestTemplate();
 
-    private final String API_KEY = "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";
-
-    public String ask(String prompt) {
+      public String ask(String prompt) {
 
         HttpHeaders headers = new HttpHeaders();
         headers.setContentType(MediaType.APPLICATION_JSON);
