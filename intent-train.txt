@@ -1,0 +1,23 @@
+greeting Hello
+greeting Hi
+greeting Good morning
+greeting Good evening
+greeting Hey there
+greeting Hello how are you
+ordering I want to buy a ticket
+order Book me a ticket
+order I need a ticket
+order Can I order a ticket
+order I want to reserve a seat
+order Buy ticket for me
+support I have a problem
+support Something is not working
+support I need help
+support Can you help me
+support I have an issue with my order
+support My ticket is not working
+bye Goodbye
+bye See you later
+bye Bye
+bye Thanks goodbye
+bye Talk to you later
